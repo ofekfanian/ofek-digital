@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/2bpayitxbxpvg.css","style"]
+:HL["/_next/static/chunks/3livtrsi1tq6l.css","style"]
 :HL["/_next/static/media/noto_sans_hebrew-s.p.2tc42favvaz5b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/clients/empire.svg","image"]
 :HL["/clients/yf.svg","image"]
 :HL["/clients/trio.png","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"nwtvBqgPXwlm3MAk2B3o7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"iA4DVB32hPE_qoEU4rYxs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
