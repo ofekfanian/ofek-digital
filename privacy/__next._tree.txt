@@ -2,4 +2,4 @@
 :HL["/_next/static/media/noto_sans_hebrew-s.p.2tc42favvaz5b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
-0:{"b":"XCLvPr7qexHje6j-0Tws5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zKnQ1YYsyhizr1PelBSy6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
