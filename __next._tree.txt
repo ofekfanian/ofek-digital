@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/30l4240vqqd3u.css?dpl=2","style"]
+:HL["/_next/static/chunks/0_6f_hdtqwxi4.css?dpl=2","style"]
 :HL["/_next/static/media/noto_sans_hebrew-s.p.2tc42favvaz5b.woff2?dpl=2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
 0:{"t":{"t":{"s":"","h":80,"c":"$Q1"}}}
